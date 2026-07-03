@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-20251210161424HSDSML"><head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regresión Lineal Simple | Regresión Lineal con repaso AED</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Tutorial">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<script src="../libs/exe_effects/exe_effects.js"> </script>
+<link rel="stylesheet" href="../libs/exe_effects/exe_effects.css">
+<script src="../libs/exe_highlighter/exe_highlighter.js"> </script>
+<link rel="stylesheet" href="../libs/exe_highlighter/exe_highlighter.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><link rel="stylesheet" href="../theme/style.css">
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#20251210161424HSDSML" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li class="current-page-parent"> <a href="../index.html" class="main-node daddy">Introducción</a>
+<ul class="other-section">
+<li> <a href="../html/repaso-definiciones-.html" class="no-ch">Repaso Definiciones </a>
+</li>
+<li> <a href="../html/repaso-analisis-exploratorio-de-datos-1.html" class="no-ch">Repaso Análisis Exploratorio de Datos 1</a>
+</li>
+<li> <a href="../html/repaso-analisis-exploratorio-de-datos-2.html" class="no-ch">Repaso Análisis Exploratorio de Datos 2</a>
+</li>
+<li class="active"> <a href="../html/regresion-lineal-simple.html" class="active no-ch">Regresión Lineal Simple</a>
+</li>
+<li> <a href="../html/regresion-lineal-multiple.html" class="no-ch">Regresión Lineal Múltiple</a>
+</li>
+<li> <a href="../html/repaso-modelo.html" class="no-ch">Repaso Modelo</a>
+</li>
+<li> <a href="../html/otros-conceptos-clave.html" class="no-ch">Otros conceptos clave</a>
+</li>
+<li> <a href="../html/evaluacion-.html" class="no-ch">Evaluación </a>
+</li>
+<li> <a href="../html/referencias.html" class="no-ch">Referencias</a>
+</li>
+</ul>
+</li>
+</ul>
+</nav><main id="20251210161424HSDSML" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Regresión Lineal con repaso AED</p></div>
+<div class="page-header"><h1 class="page-title">Regresión Lineal Simple</h1></div>
+</header><div id="page-content-20251210161424HSDSML" class="page-content">
+<article id="20251210161424PQOMGB" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/description.png" alt="">
+</div>
+<h1 class="box-title">Forma del Modelo</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20251129171724137RWC" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20251129171724137RWC&quot;}">
+<div class="exe-text-template">
+    <p>En este caso los modelos cuentan con una única variable X y son de la forma:&nbsp;</p>
+<p><br></p>
+<p style="text-align: center;"><span class="exe-math-rendered" data-latex="\(y = \beta_{0} + \beta_{1}X\)"><svg xmlns="http://www.w3.org/2000/svg" width="13.355ex" height="2.059ex" role="img" focusable="false" viewBox="0 -705 5903.1 910" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" style="vertical-align: -0.464ex;"><defs><path id="MJX-3106-TEX-I-1D466" d="M21 287Q21 301 36 335T84 406T158 442Q199 442 224 419T250 355Q248 336 247 334Q247 331 231 288T198 191T182 105Q182 62 196 45T238 27Q261 27 281 38T312 61T339 94Q339 95 344 114T358 173T377 247Q415 397 419 404Q432 431 462 431Q475 431 483 424T494 412T496 403Q496 390 447 193T391 -23Q363 -106 294 -155T156 -205Q111 -205 77 -183T43 -117Q43 -95 50 -80T69 -58T89 -48T106 -45Q150 -45 150 -87Q150 -107 138 -122T115 -142T102 -147L99 -148Q101 -153 118 -160T152 -167H160Q177 -167 186 -165Q219 -156 247 -127T290 -65T313 -9T321 21L315 17Q309 13 296 6T270 -6Q250 -11 231 -11Q185 -11 150 11T104 82Q103 89 103 113Q103 170 138 262T173 379Q173 380 173 381Q173 390 173 393T169 400T158 404H154Q131 404 112 385T82 344T65 302T57 280Q55 278 41 278H27Q21 284 21 287Z"></path><path id="MJX-3106-TEX-N-3D" d="M56 347Q56 360 70 367H707Q722 359 722 347Q722 336 708 328L390 327H72Q56 332 56 347ZM56 153Q56 168 72 173H708Q722 163 722 153Q722 140 707 133H70Q56 140 56 153Z"></path><path id="MJX-3106-TEX-I-1D6FD" d="M29 -194Q23 -188 23 -186Q23 -183 102 134T186 465Q208 533 243 584T309 658Q365 705 429 705H431Q493 705 533 667T573 570Q573 465 469 396L482 383Q533 332 533 252Q533 139 448 65T257 -10Q227 -10 203 -2T165 17T143 40T131 59T126 65L62 -188Q60 -194 42 -194H29ZM353 431Q392 431 427 419L432 422Q436 426 439 429T449 439T461 453T472 471T484 495T493 524T501 560Q503 569 503 593Q503 611 502 616Q487 667 426 667Q384 667 347 643T286 582T247 514T224 455Q219 439 186 308T152 168Q151 163 151 147Q151 99 173 68Q204 26 260 26Q302 26 349 51T425 137Q441 171 449 214T457 279Q457 337 422 372Q380 358 347 358H337Q258 358 258 389Q258 396 261 403Q275 431 353 431Z"></path><path id="MJX-3106-TEX-N-30" d="M96 585Q152 666 249 666Q297 666 345 640T423 548Q460 465 460 320Q460 165 417 83Q397 41 362 16T301 -15T250 -22Q224 -22 198 -16T137 16T82 83Q39 165 39 320Q39 494 96 585ZM321 597Q291 629 250 629Q208 629 178 597Q153 571 145 525T137 333Q137 175 145 125T181 46Q209 16 250 16Q290 16 318 46Q347 76 354 130T362 333Q362 478 354 524T321 597Z"></path><path id="MJX-3106-TEX-N-2B" d="M56 237T56 250T70 270H369V420L370 570Q380 583 389 583Q402 583 409 568V270H707Q722 262 722 250T707 230H409V-68Q401 -82 391 -82H389H387Q375 -82 369 -68V230H70Q56 237 56 250Z"></path><path id="MJX-3106-TEX-N-31" d="M213 578L200 573Q186 568 160 563T102 556H83V602H102Q149 604 189 617T245 641T273 663Q275 666 285 666Q294 666 302 660V361L303 61Q310 54 315 52T339 48T401 46H427V0H416Q395 3 257 3Q121 3 100 0H88V46H114Q136 46 152 46T177 47T193 50T201 52T207 57T213 61V578Z"></path><path id="MJX-3106-TEX-I-1D44B" d="M42 0H40Q26 0 26 11Q26 15 29 27Q33 41 36 43T55 46Q141 49 190 98Q200 108 306 224T411 342Q302 620 297 625Q288 636 234 637H206Q200 643 200 645T202 664Q206 677 212 683H226Q260 681 347 681Q380 681 408 681T453 682T473 682Q490 682 490 671Q490 670 488 658Q484 643 481 640T465 637Q434 634 411 620L488 426L541 485Q646 598 646 610Q646 628 622 635Q617 635 609 637Q594 637 594 648Q594 650 596 664Q600 677 606 683H618Q619 683 643 683T697 681T738 680Q828 680 837 683H845Q852 676 852 672Q850 647 840 637H824Q790 636 763 628T722 611T698 593L687 584Q687 585 592 480L505 384Q505 383 536 304T601 142T638 56Q648 47 699 46Q734 46 734 37Q734 35 732 23Q728 7 725 4T711 1Q708 1 678 1T589 2Q528 2 496 2T461 1Q444 1 444 10Q444 11 446 25Q448 35 450 39T455 44T464 46T480 47T506 54Q523 62 523 64Q522 64 476 181L429 299Q241 95 236 84Q232 76 232 72Q232 53 261 47Q262 47 267 47T273 46Q276 46 277 46T280 45T283 42T284 35Q284 26 282 19Q279 6 276 4T261 1Q258 1 243 1T201 2T142 2Q64 2 42 0Z"></path></defs><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D466" xlink:href="#MJX-3106-TEX-I-1D466"></use></g><g data-mml-node="mo" transform="translate(767.8,0)"><use data-c="3D" xlink:href="#MJX-3106-TEX-N-3D"></use></g><g data-mml-node="msub" transform="translate(1823.6,0)"><g data-mml-node="mi"><use data-c="1D6FD" xlink:href="#MJX-3106-TEX-I-1D6FD"></use></g><g data-mml-node="TeXAtom" transform="translate(599,-150) scale(0.707)" data-mjx-texclass="ORD"><g data-mml-node="mn"><use data-c="30" xlink:href="#MJX-3106-TEX-N-30"></use></g></g></g><g data-mml-node="mo" transform="translate(3048.3,0)"><use data-c="2B" xlink:href="#MJX-3106-TEX-N-2B"></use></g><g data-mml-node="msub" transform="translate(4048.6,0)"><g data-mml-node="mi"><use data-c="1D6FD" xlink:href="#MJX-3106-TEX-I-1D6FD"></use></g><g data-mml-node="TeXAtom" transform="translate(599,-150) scale(0.707)" data-mjx-texclass="ORD"><g data-mml-node="mn"><use data-c="31" xlink:href="#MJX-3106-TEX-N-31"></use></g></g></g><g data-mml-node="mi" transform="translate(5051.1,0)"><use data-c="1D44B" xlink:href="#MJX-3106-TEX-I-1D44B"></use></g></g></g></svg><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><msub><mi>β</mi><mrow data-mjx-texclass="ORD"><mn>0</mn></mrow></msub><mo>+</mo><msub><mi>β</mi><mrow data-mjx-texclass="ORD"><mn>1</mn></mrow></msub><mi>X</mi></math></span></p>
+<p style="text-align: left;">Es decir, la relación entre <span class="exe-math-rendered" data-latex="\(X\)"><svg xmlns="http://www.w3.org/2000/svg" width="1.928ex" height="1.545ex" role="img" focusable="false" viewBox="0 -683 852 683" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" style="vertical-align: 0px;"><defs><path id="MJX-3107-TEX-I-1D44B" d="M42 0H40Q26 0 26 11Q26 15 29 27Q33 41 36 43T55 46Q141 49 190 98Q200 108 306 224T411 342Q302 620 297 625Q288 636 234 637H206Q200 643 200 645T202 664Q206 677 212 683H226Q260 681 347 681Q380 681 408 681T453 682T473 682Q490 682 490 671Q490 670 488 658Q484 643 481 640T465 637Q434 634 411 620L488 426L541 485Q646 598 646 610Q646 628 622 635Q617 635 609 637Q594 637 594 648Q594 650 596 664Q600 677 606 683H618Q619 683 643 683T697 681T738 680Q828 680 837 683H845Q852 676 852 672Q850 647 840 637H824Q790 636 763 628T722 611T698 593L687 584Q687 585 592 480L505 384Q505 383 536 304T601 142T638 56Q648 47 699 46Q734 46 734 37Q734 35 732 23Q728 7 725 4T711 1Q708 1 678 1T589 2Q528 2 496 2T461 1Q444 1 444 10Q444 11 446 25Q448 35 450 39T455 44T464 46T480 47T506 54Q523 62 523 64Q522 64 476 181L429 299Q241 95 236 84Q232 76 232 72Q232 53 261 47Q262 47 267 47T273 46Q276 46 277 46T280 45T283 42T284 35Q284 26 282 19Q279 6 276 4T261 1Q258 1 243 1T201 2T142 2Q64 2 42 0Z"></path></defs><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D44B" xlink:href="#MJX-3107-TEX-I-1D44B"></use></g></g></g></svg><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>X</mi></math></span> y <span class="exe-math-rendered" data-latex="\(y\)"><svg xmlns="http://www.w3.org/2000/svg" width="1.109ex" height="1.464ex" role="img" focusable="false" viewBox="0 -442 490 647" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" style="vertical-align: -0.464ex;"><defs><path id="MJX-3108-TEX-I-1D466" d="M21 287Q21 301 36 335T84 406T158 442Q199 442 224 419T250 355Q248 336 247 334Q247 331 231 288T198 191T182 105Q182 62 196 45T238 27Q261 27 281 38T312 61T339 94Q339 95 344 114T358 173T377 247Q415 397 419 404Q432 431 462 431Q475 431 483 424T494 412T496 403Q496 390 447 193T391 -23Q363 -106 294 -155T156 -205Q111 -205 77 -183T43 -117Q43 -95 50 -80T69 -58T89 -48T106 -45Q150 -45 150 -87Q150 -107 138 -122T115 -142T102 -147L99 -148Q101 -153 118 -160T152 -167H160Q177 -167 186 -165Q219 -156 247 -127T290 -65T313 -9T321 21L315 17Q309 13 296 6T270 -6Q250 -11 231 -11Q185 -11 150 11T104 82Q103 89 103 113Q103 170 138 262T173 379Q173 380 173 381Q173 390 173 393T169 400T158 404H154Q131 404 112 385T82 344T65 302T57 280Q55 278 41 278H27Q21 284 21 287Z"></path></defs><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D466" xlink:href="#MJX-3108-TEX-I-1D466"></use></g></g></g></svg><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math></span> está dada por una línea recta.</p>
+<figure id="figure_imagen_1" class="exe-figure  position-center" style="width: 536px;"><img src="../content/resources/20251129171724137RWC/linea_recta.jpg" width="536" height="357" alt="Gráfico de puntos de datos (X,y) y una línea recta que modela a los datos. " id="imagen_1" class="imagen_1"></figure>
+<p style="text-align: left;"><br></p>
+<p><audio controls="controls" src="../content/resources/20251129171724137RWC/1764966579790lpkvrudyagi.webm"><a href="../content/resources/20251129171724137RWC/1764966579790lpkvrudyagi.webm">1764966579790lpkvrudyagi.webm</a></audio></p>
+</div>
+</div><div id="20251129201743749GRT" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20251129201743749GRT&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>En Python se hace uso de la librería SciKit-Learn para implementar métodos de aprendizaje automático.&nbsp;</p>
+<p><img src="../content/resources/20251129201743749GRT/0_XsOP0s6jQhK-htID.jpg" width="304" height="176" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p>Se recomienda revisar la documentación de la librería todo el tiempo, la cual puede encontrar dando clic en <a href="https://scikit-learn.org/stable/user_guide.html" title="Documentación SciKit Learn " target="_blank" id="link_0" rel="noopener">este enlace.</a></p>
+<p><br></p>
+<p><audio controls="controls" src="../content/resources/20251129201743749GRT/176496668478725scsyir2w2.webm"><a href="../content/resources/20251129201743749GRT/176496668478725scsyir2w2.webm">176496668478725scsyir2w2.webm</a></audio></p><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article><article id="20251210161424DNNMFB" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/edit_note.png" alt="">
+</div>
+<h1 class="box-title">Ejemplo</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="202511291945031835PM" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;202511291945031835PM&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>La obtención de celulosa a partir de subproductos agroindustriales como la cascarilla de café, requiere de un proceso de blanqueamiento de la materia prima. El desempeño de este proceso puede hacerse midiendo un índice blancura (WI, por sus siglas en inglés) con métodos como la colorimetría, pero se quiere establecer si es posible determinar ese valor de colorimetría a partir de una medición hecha con fotografía.&nbsp;</p>
+<p>Se cuenta con set de datos, donde <span class="exe-math-rendered" data-latex="\(X\)"><svg xmlns="http://www.w3.org/2000/svg" width="1.928ex" height="1.545ex" role="img" focusable="false" viewBox="0 -683 852 683" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" style="vertical-align: 0px;"><defs><path id="MJX-3109-TEX-I-1D44B" d="M42 0H40Q26 0 26 11Q26 15 29 27Q33 41 36 43T55 46Q141 49 190 98Q200 108 306 224T411 342Q302 620 297 625Q288 636 234 637H206Q200 643 200 645T202 664Q206 677 212 683H226Q260 681 347 681Q380 681 408 681T453 682T473 682Q490 682 490 671Q490 670 488 658Q484 643 481 640T465 637Q434 634 411 620L488 426L541 485Q646 598 646 610Q646 628 622 635Q617 635 609 637Q594 637 594 648Q594 650 596 664Q600 677 606 683H618Q619 683 643 683T697 681T738 680Q828 680 837 683H845Q852 676 852 672Q850 647 840 637H824Q790 636 763 628T722 611T698 593L687 584Q687 585 592 480L505 384Q505 383 536 304T601 142T638 56Q648 47 699 46Q734 46 734 37Q734 35 732 23Q728 7 725 4T711 1Q708 1 678 1T589 2Q528 2 496 2T461 1Q444 1 444 10Q444 11 446 25Q448 35 450 39T455 44T464 46T480 47T506 54Q523 62 523 64Q522 64 476 181L429 299Q241 95 236 84Q232 76 232 72Q232 53 261 47Q262 47 267 47T273 46Q276 46 277 46T280 45T283 42T284 35Q284 26 282 19Q279 6 276 4T261 1Q258 1 243 1T201 2T142 2Q64 2 42 0Z"></path></defs><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D44B" xlink:href="#MJX-3109-TEX-I-1D44B"></use></g></g></g></svg><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>X</mi></math></span> es el índice blancura medido con fotografía, y <span class="exe-math-rendered" data-latex="\(y \)"><svg xmlns="http://www.w3.org/2000/svg" width="1.109ex" height="1.464ex" role="img" focusable="false" viewBox="0 -442 490 647" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" style="vertical-align: -0.464ex;"><defs><path id="MJX-3110-TEX-I-1D466" d="M21 287Q21 301 36 335T84 406T158 442Q199 442 224 419T250 355Q248 336 247 334Q247 331 231 288T198 191T182 105Q182 62 196 45T238 27Q261 27 281 38T312 61T339 94Q339 95 344 114T358 173T377 247Q415 397 419 404Q432 431 462 431Q475 431 483 424T494 412T496 403Q496 390 447 193T391 -23Q363 -106 294 -155T156 -205Q111 -205 77 -183T43 -117Q43 -95 50 -80T69 -58T89 -48T106 -45Q150 -45 150 -87Q150 -107 138 -122T115 -142T102 -147L99 -148Q101 -153 118 -160T152 -167H160Q177 -167 186 -165Q219 -156 247 -127T290 -65T313 -9T321 21L315 17Q309 13 296 6T270 -6Q250 -11 231 -11Q185 -11 150 11T104 82Q103 89 103 113Q103 170 138 262T173 379Q173 380 173 381Q173 390 173 393T169 400T158 404H154Q131 404 112 385T82 344T65 302T57 280Q55 278 41 278H27Q21 284 21 287Z"></path></defs><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D466" xlink:href="#MJX-3110-TEX-I-1D466"></use></g></g></g></svg><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math></span> el índice de blancura medido con colorimetría.&nbsp;</p>
+<p><audio controls="controls" src="../content/resources/202511291945031835PM/1764966798154vdbn7adf1re.webm"><a href="../content/resources/202511291945031835PM/1764966798154vdbn7adf1re.webm">1764966798154vdbn7adf1re.webm</a></audio></p>
+<table border="1" height="5" class="exe-table" style="width: 34.5941%; height: 692.8px; border-color: #169179; border-style: solid;">
+<tbody>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px;">Número de fila</td>
+<td height="19" width="83" style="height: 53.2875px; width: 37.6269%;"><span class="exe-math-rendered" data-latex="\(X\)"><svg xmlns="http://www.w3.org/2000/svg" width="1.928ex" height="1.545ex" role="img" focusable="false" viewBox="0 -683 852 683" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" style="vertical-align: 0px;"><defs><path id="MJX-3111-TEX-I-1D44B" d="M42 0H40Q26 0 26 11Q26 15 29 27Q33 41 36 43T55 46Q141 49 190 98Q200 108 306 224T411 342Q302 620 297 625Q288 636 234 637H206Q200 643 200 645T202 664Q206 677 212 683H226Q260 681 347 681Q380 681 408 681T453 682T473 682Q490 682 490 671Q490 670 488 658Q484 643 481 640T465 637Q434 634 411 620L488 426L541 485Q646 598 646 610Q646 628 622 635Q617 635 609 637Q594 637 594 648Q594 650 596 664Q600 677 606 683H618Q619 683 643 683T697 681T738 680Q828 680 837 683H845Q852 676 852 672Q850 647 840 637H824Q790 636 763 628T722 611T698 593L687 584Q687 585 592 480L505 384Q505 383 536 304T601 142T638 56Q648 47 699 46Q734 46 734 37Q734 35 732 23Q728 7 725 4T711 1Q708 1 678 1T589 2Q528 2 496 2T461 1Q444 1 444 10Q444 11 446 25Q448 35 450 39T455 44T464 46T480 47T506 54Q523 62 523 64Q522 64 476 181L429 299Q241 95 236 84Q232 76 232 72Q232 53 261 47Q262 47 267 47T273 46Q276 46 277 46T280 45T283 42T284 35Q284 26 282 19Q279 6 276 4T261 1Q258 1 243 1T201 2T142 2Q64 2 42 0Z"></path></defs><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D44B" xlink:href="#MJX-3111-TEX-I-1D44B"></use></g></g></g></svg><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>X</mi></math></span></td>
+<td width="83" style="width: 37.6269%; height: 53.2875px;"><span class="exe-math-rendered" data-latex="\(y\)"><svg xmlns="http://www.w3.org/2000/svg" width="1.109ex" height="1.464ex" role="img" focusable="false" viewBox="0 -442 490 647" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" style="vertical-align: -0.464ex;"><defs><path id="MJX-3112-TEX-I-1D466" d="M21 287Q21 301 36 335T84 406T158 442Q199 442 224 419T250 355Q248 336 247 334Q247 331 231 288T198 191T182 105Q182 62 196 45T238 27Q261 27 281 38T312 61T339 94Q339 95 344 114T358 173T377 247Q415 397 419 404Q432 431 462 431Q475 431 483 424T494 412T496 403Q496 390 447 193T391 -23Q363 -106 294 -155T156 -205Q111 -205 77 -183T43 -117Q43 -95 50 -80T69 -58T89 -48T106 -45Q150 -45 150 -87Q150 -107 138 -122T115 -142T102 -147L99 -148Q101 -153 118 -160T152 -167H160Q177 -167 186 -165Q219 -156 247 -127T290 -65T313 -9T321 21L315 17Q309 13 296 6T270 -6Q250 -11 231 -11Q185 -11 150 11T104 82Q103 89 103 113Q103 170 138 262T173 379Q173 380 173 381Q173 390 173 393T169 400T158 404H154Q131 404 112 385T82 344T65 302T57 280Q55 278 41 278H27Q21 284 21 287Z"></path></defs><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D466" xlink:href="#MJX-3112-TEX-I-1D466"></use></g></g></g></svg><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math></span></td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">0</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">96.6272163</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">88.1467768</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">1</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">95.5096091</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">86.4764095</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">2</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">92.9721342</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">83.6425644</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">3</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">88.2576184</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">79.1465447</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">4</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">84.1778921</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">75.3283199</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">5</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">81.3735438</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">72.6152488</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">6</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">75.7362208</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">67.5145971</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">7</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">71.3261567</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">63.1774553</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">8</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">66.1694474</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">59.6238944</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">9</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">64.2579825</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">58.6277122</td>
+</tr>
+<tr style="height: 53.2875px;">
+<td style="width: 24.7545%; height: 53.2875px; text-align: center;">10</td>
+<td height="19" align="right" style="height: 53.2875px; width: 37.6269%;">61.4245771</td>
+<td align="right" style="width: 37.6269%; height: 53.2875px;">56.2072335</td>
+</tr>
+<tr style="height: 53.35px;">
+<td style="width: 24.7545%; height: 53.35px; text-align: center;">11</td>
+<td height="19" align="right" style="height: 53.35px; width: 37.6269%;">59.2643026</td>
+<td align="right" style="width: 37.6269%; height: 53.35px;">53.8395559</td>
+</tr>
+</tbody>
+</table>
+<p><br></p><p class="clearfix"></p></div>
+            </div></div></div>
+</div><div id="2025112920030746318F" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;2025112920030746318F&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Ahora, implementemos un código en Python para encontrar un modelo de Regresión Simple para los datos de antes.&nbsp;</p>
+<p><audio controls="controls" src="../content/resources/2025112920030746318F/1764966952060u6yqq5btegt.webm"><a href="../content/resources/2025112920030746318F/1764966952060u6yqq5btegt.webm">1764966952060u6yqq5btegt.webm</a></audio></p>
+<div class="exe-fx exe-accordion">
+<h2>Carga de datos</h2>
+<p>Lo primero es cargar los datos con ayuda de la librería Pandas. Suponiendo que los datos se encuentran en la misma carpeta en un archivo llamado <span style="font-family: terminal, monaco, monospace;">"data_validación.xlsx".</span></p>
+<p><span style="font-family: terminal, monaco, monospace;"><audio controls="controls" src="../content/resources/2025112920030746318F/17649670138573zvlysvbr6i.webm"><a href="../content/resources/2025112920030746318F/17649670138573zvlysvbr6i.webm">17649670138573zvlysvbr6i.webm</a></audio></span></p>
+<div class="highlighted-code code-style-2 language-python">
+<div>
+<pre><code>import pandas as pd 
+
+data = pd.read_excel("data_validación.xlsx")
+
+X = data[['X']]
+
+y = data['Y]</code></pre>
+</div>
+</div>
+<h2>Generación del modelo&nbsp;</h2>
+<p>Seguidamente, debemos crear y ajustar el modelo con ayuda de la librería SciKit_learn</p>
+<p><audio controls="controls" src="../content/resources/2025112920030746318F/1764967046133lundufc26h.webm"><a href="../content/resources/2025112920030746318F/1764967046133lundufc26h.webm">1764967046133lundufc26h.webm</a></audio></p>
+<div class="highlighted-code code-style-2 language-python">
+<div>
+<pre><code>from sklearn.linear_model import LinearRegression
+
+modelo = LinearRegression(fit_intercept=True) # se crea un objeto de la clase LinearRegression 
+modelo.fit(X,y) # luego se ajusta el objeto con el método fit() a los datos de interés</code></pre>
+</div>
+</div>
+<h2>Coeficientes del modelo&nbsp;</h2>
+<p>Los coeficientes del modelo son atributos del objeto "modelo" creado, <span class="exe-math-rendered" data-latex="\(\beta_{0}\)"><svg xmlns="http://www.w3.org/2000/svg" width="2.268ex" height="2.034ex" role="img" focusable="false" viewBox="0 -705 1002.6 899" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" style="vertical-align: -0.439ex;"><defs><path id="MJX-3113-TEX-I-1D6FD" d="M29 -194Q23 -188 23 -186Q23 -183 102 134T186 465Q208 533 243 584T309 658Q365 705 429 705H431Q493 705 533 667T573 570Q573 465 469 396L482 383Q533 332 533 252Q533 139 448 65T257 -10Q227 -10 203 -2T165 17T143 40T131 59T126 65L62 -188Q60 -194 42 -194H29ZM353 431Q392 431 427 419L432 422Q436 426 439 429T449 439T461 453T472 471T484 495T493 524T501 560Q503 569 503 593Q503 611 502 616Q487 667 426 667Q384 667 347 643T286 582T247 514T224 455Q219 439 186 308T152 168Q151 163 151 147Q151 99 173 68Q204 26 260 26Q302 26 349 51T425 137Q441 171 449 214T457 279Q457 337 422 372Q380 358 347 358H337Q258 358 258 389Q258 396 261 403Q275 431 353 431Z"></path><path id="MJX-3113-TEX-N-30" d="M96 585Q152 666 249 666Q297 666 345 640T423 548Q460 465 460 320Q460 165 417 83Q397 41 362 16T301 -15T250 -22Q224 -22 198 -16T137 16T82 83Q39 165 39 320Q39 494 96 585ZM321 597Q291 629 250 629Q208 629 178 597Q153 571 145 525T137 333Q137 175 145 125T181 46Q209 16 250 16Q290 16 318 46Q347 76 354 130T362 333Q362 478 354 524T321 597Z"></path></defs><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="msub"><g data-mml-node="mi"><use data-c="1D6FD" xlink:href="#MJX-3113-TEX-I-1D6FD"></use></g><g data-mml-node="TeXAtom" transform="translate(599,-150) scale(0.707)" data-mjx-texclass="ORD"><g data-mml-node="mn"><use data-c="30" xlink:href="#MJX-3113-TEX-N-30"></use></g></g></g></g></g></svg><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>β</mi><mrow data-mjx-texclass="ORD"><mn>0</mn></mrow></msub></math></span> está en el atributo intercept_ y <span class="exe-math-rendered" data-latex="\(\beta_{1}\)"><svg xmlns="http://www.w3.org/2000/svg" width="2.268ex" height="2.034ex" role="img" focusable="false" viewBox="0 -705 1002.6 899" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" style="vertical-align: -0.439ex;"><defs><path id="MJX-3114-TEX-I-1D6FD" d="M29 -194Q23 -188 23 -186Q23 -183 102 134T186 465Q208 533 243 584T309 658Q365 705 429 705H431Q493 705 533 667T573 570Q573 465 469 396L482 383Q533 332 533 252Q533 139 448 65T257 -10Q227 -10 203 -2T165 17T143 40T131 59T126 65L62 -188Q60 -194 42 -194H29ZM353 431Q392 431 427 419L432 422Q436 426 439 429T449 439T461 453T472 471T484 495T493 524T501 560Q503 569 503 593Q503 611 502 616Q487 667 426 667Q384 667 347 643T286 582T247 514T224 455Q219 439 186 308T152 168Q151 163 151 147Q151 99 173 68Q204 26 260 26Q302 26 349 51T425 137Q441 171 449 214T457 279Q457 337 422 372Q380 358 347 358H337Q258 358 258 389Q258 396 261 403Q275 431 353 431Z"></path><path id="MJX-3114-TEX-N-31" d="M213 578L200 573Q186 568 160 563T102 556H83V602H102Q149 604 189 617T245 641T273 663Q275 666 285 666Q294 666 302 660V361L303 61Q310 54 315 52T339 48T401 46H427V0H416Q395 3 257 3Q121 3 100 0H88V46H114Q136 46 152 46T177 47T193 50T201 52T207 57T213 61V578Z"></path></defs><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="msub"><g data-mml-node="mi"><use data-c="1D6FD" xlink:href="#MJX-3114-TEX-I-1D6FD"></use></g><g data-mml-node="TeXAtom" transform="translate(599,-150) scale(0.707)" data-mjx-texclass="ORD"><g data-mml-node="mn"><use data-c="31" xlink:href="#MJX-3114-TEX-N-31"></use></g></g></g></g></g></svg><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>β</mi><mrow data-mjx-texclass="ORD"><mn>1</mn></mrow></msub></math></span> en el atributo coef_</p>
+<p><audio controls="controls" src="../content/resources/2025112920030746318F/1764967088210qp09ssb2p1.webm"><a href="../content/resources/2025112920030746318F/1764967088210qp09ssb2p1.webm">1764967088210qp09ssb2p1.webm</a></audio></p>
+<div class="highlighted-code code-style-2 language-python">
+<div>
+<pre><code>beta0 = modelo.intercept_ 
+beta1 = modelo.coef_
+
+x_plot = np.linspace(58,97,20) #rango de datos de un X para probar
+
+y_plot = beta0 + beta1*x_plot #valor de y predichos por el modelo para los x_plot</code></pre>
+</div>
+</div>
+<h2>Gráfica del modelo&nbsp;</h2>
+<p>En el caso de un modelo de regresión lineal simple, es posible graficar el modelo, el cual tiene la forma de una línea recta. Grafiquemos los datos x_plot y y_plot generados antes, contra los datos originales.&nbsp;</p>
+<p><audio controls="controls" src="../content/resources/2025112920030746318F/17649671543247te6k4nfwjm.webm"><a href="../content/resources/2025112920030746318F/17649671543247te6k4nfwjm.webm">17649671543247te6k4nfwjm.webm</a></audio></p>
+<div class="highlighted-code code-style-2 language-python">
+<div>
+<pre><code>import matplotlib.pyplot as plt 
+
+fig, ax = plt.subplots()
+
+ax.plot(x_plot,y_plot,c='k',lw=2, label="Modelo")
+ax.scatter(X,y,c=[245/255, 149/255, 39/255],label="Datos reales")
+
+ax.set_ylabel("WI (Colorimetría)",fontname = "Arial",fontsize=12)
+ax.set_xlabel("WI (Fotografía)", fontname="Arial",fontsize=12)
+
+plt.xticks(fontfamily = "Arial",fontsize=12)
+plt.yticks(fontfamily = "Arial",fontsize=12)
+ax.legend(prop={'family':"Arial", 'size':10},loc=(0.1,0.7),fontsize=12)</code></pre>
+</div>
+</div>
+<p><img src="../content/resources/2025112920030746318F/modelo_WI.jpg" width="566" height="377" alt="Dispersión de puntos de datos reales de WI(Colorimetría) contra WI (fotografía) y línea recta modelada." style="display: block; margin-left: auto; margin-right: auto;">Vemos que el modelo (línea negra) describe en este caso, muy bien, la relación que tienen el índice de blancura medido con fotografía y medido con colorimetría. Sin embargo, qué tan bien se desempeña un modelo requiere de métricas usadas apropiadamente para este fin.&nbsp;</p>
+<p><audio controls="controls" src="../content/resources/2025112920030746318F/176496720771302taibpku5m.webm"><a href="../content/resources/2025112920030746318F/176496720771302taibpku5m.webm">176496720771302taibpku5m.webm</a></audio></p>
+</div>
+<h2><br></h2><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/repaso-analisis-exploratorio-de-datos-2.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/regresion-lineal-multiple.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter"><div id="siteFooterContent"></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+
+</body></html>
